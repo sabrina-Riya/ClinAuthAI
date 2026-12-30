@@ -1,0 +1,44 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-C001
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Alexis664 Raymond398 Hickle134
+Patient ID: 94a2ec2e-f8c0-088b-0451-41f35054ece7
+Date of birth: 1990-06-29
+Sex: male
+
+RECORD HISTORY
+Most recent encounter date: 2026-09-25
+Encounter type: General examination of patient (procedure)
+Most recent procedure: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) on 2026-09-25
+
+CONDITIONS
+Active conditions on record:
+- Aortic valve stenosis (disorder)
+- Body mass index 30+ - obesity (finding)
+- Essential hypertension (disorder)
+
+MEDICATIONS
+Active medications on record:
+- amLODIPine 2.5 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 30.3 kg/m2
+Blood pressure (latest recorded): 139/105 mmHg
+
+SLEEP HISTORY
+Chief complaint: sudden daytime sleep episodes.
+Symptom duration: 7 months.
+Snoring history: no snoring reported.
+Observed breathing: no breathing pauses observed by a bed partner.
+Epworth Sleepiness Scale score: 16/24.
+
+PRIOR CARE
+Previous treatment: sleep hygiene counselling.
+Prior sleep study: none reported by the patient.
+
+REQUEST
+Suspected condition: narcolepsy.
+Requested test: polysomnography followed by multiple sleep latency test.

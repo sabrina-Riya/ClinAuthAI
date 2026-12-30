@@ -1,0 +1,29 @@
+{
+  "pair_id": "CA-P003",
+  "document_ids": [
+    "CA-P003A",
+    "CA-P003B"
+  ],
+  "patient_id": "6b1822b1-94ae-8deb-ea28-ce79575c8d46",
+  "conflicts": [
+    {
+      "field_name": "epworth_score",
+      "competing_values": [
+        {
+          "value": "19/24",
+          "evidence": "Epworth Sleepiness Scale score: 19/24.",
+          "source_document_id": "CA-P003A",
+          "page": 1,
+          "provenance": "test_fixture"
+        },
+        {
+          "value": "12/24",
+          "evidence": "ESS total today was 12/24.",
+          "source_document_id": "CA-P003B",
+          "page": 1,
+          "provenance": "test_fixture"
+        }
+      ]
+    }
+  ]
+}

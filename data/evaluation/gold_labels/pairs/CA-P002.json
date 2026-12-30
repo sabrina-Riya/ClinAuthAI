@@ -1,0 +1,29 @@
+{
+  "pair_id": "CA-P002",
+  "document_ids": [
+    "CA-P002A",
+    "CA-P002B"
+  ],
+  "patient_id": "4c9adcd2-2ab4-6fa7-c8b2-801a134792f9",
+  "conflicts": [
+    {
+      "field_name": "previous_treatment",
+      "competing_values": [
+        {
+          "value": "sleep hygiene counselling",
+          "evidence": "Previous treatment: sleep hygiene counselling.",
+          "source_document_id": "CA-P002A",
+          "page": 1,
+          "provenance": "test_fixture"
+        },
+        {
+          "value": "positional therapy",
+          "evidence": "The patient previously tried positional therapy.",
+          "source_document_id": "CA-P002B",
+          "page": 1,
+          "provenance": "test_fixture"
+        }
+      ]
+    }
+  ]
+}

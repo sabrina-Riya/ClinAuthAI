@@ -1,0 +1,45 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-C003
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Alton320 Dominic463 Osinski784
+Patient ID: 8579dbe6-1e22-164a-b684-746d90a0a526
+Date of birth: 1978-03-30
+Sex: male
+
+RECORD HISTORY
+Most recent encounter date: 2026-05-30
+Encounter type: Encounter for symptom (procedure)
+Most recent procedure: Oral health education (procedure) on 2026-05-14
+
+CONDITIONS
+Active conditions on record:
+- Anemia (disorder)
+- Body mass index 30+ - obesity (finding)
+- Loss of teeth (disorder)
+- Prediabetes (finding)
+
+MEDICATIONS
+Active medications on record:
+- Vitamin B12 5 MG/ML Injectable Solution
+
+VITALS
+BMI (latest recorded): 30.3 kg/m2
+Blood pressure (latest recorded): 115/88 mmHg
+
+SLEEP HISTORY
+Chief complaint: excessive daytime sleepiness and unrefreshing sleep.
+Symptom duration: 11 months.
+Snoring history: loud nightly snoring.
+Observed breathing: breathing pauses observed by a bed partner.
+Epworth Sleepiness Scale score: 18/24.
+
+PRIOR CARE
+Previous treatment: a fixed sleep schedule.
+Prior sleep study: none reported by the patient.
+
+REQUEST
+Suspected condition: obstructive sleep apnea.
+Requested test: attended in-laboratory polysomnography.

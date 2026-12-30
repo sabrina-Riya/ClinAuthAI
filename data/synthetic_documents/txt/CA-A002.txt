@@ -1,0 +1,47 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-A002
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Christena299 Gertrude228 Schuster709
+Patient ID: 2c9bfae3-d2d3-cb55-a3e2-8b254aa15af7
+Date of birth: 1973-07-16
+Sex: female
+
+RECORD HISTORY
+Most recent encounter date: 2026-08-17
+Encounter type: Encounter for check up (procedure)
+Most recent procedure: Oral health education (procedure) on 2026-08-17
+
+CONDITIONS
+Active conditions on record:
+- Anemia (disorder)
+- Body mass index 30+ - obesity (finding)
+- Essential hypertension (disorder)
+- Metabolic syndrome X (disorder)
+- Prediabetes (finding)
+
+MEDICATIONS
+Active medications on record:
+- doxycycline hyclate 100 MG
+- lisinopril 10 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 28.4 kg/m2
+Blood pressure (latest recorded): 134/82 mmHg
+
+SLEEP HISTORY
+Reason for visit: excessive daytime sleepiness and unrefreshing sleep.
+Symptoms have been present for 11 months.
+On snoring, the history is: loud nightly snoring.
+Bed partner report: breathing pauses observed by a bed partner.
+ESS total today was 17/24.
+
+PRIOR CARE
+Previous treatment: may have tried an over-the-counter nasal strip; details uncertain.
+Earlier sleep testing: none reported by the patient.
+
+REQUEST
+Evaluation is for suspected obstructive sleep apnea.
+Order requested for attended in-laboratory polysomnography.

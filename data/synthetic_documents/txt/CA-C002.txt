@@ -1,0 +1,54 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-C002
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Alisha974 Rufina863 Carter549
+Patient ID: d00a17e9-2868-cd2a-b339-d455161b1be0
+Date of birth: 1973-09-10
+Sex: female
+
+RECORD HISTORY
+Most recent encounter date: 2026-12-21
+Encounter type: Follow-up encounter (procedure)
+Most recent procedure: Oral health education (procedure) on 2026-12-14
+
+CONDITIONS
+Active conditions on record:
+- Body mass index 30+ - obesity (finding)
+- Chronic low back pain (finding)
+- Chronic pain (finding)
+- Chronic sinusitis (disorder)
+- Dependent drug abuse (disorder)
+- Fibromyalgia (disorder)
+- Hyperlipidemia (disorder)
+
+MEDICATIONS
+Active medications on record:
+- 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule
+- 72 HR Fentanyl 0.025 MG/HR Transdermal System
+- Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet
+- Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet
+- Simvastatin 10 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 30.0 kg/m2
+Blood pressure (latest recorded): 132/80 mmHg
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Document ID: CA-C002 (continued)
+
+SLEEP HISTORY
+Reason for visit: excessive daytime sleepiness and unrefreshing sleep.
+Symptoms have been present for 8 months.
+On snoring, the history is: loud nightly snoring.
+Bed partner report: breathing pauses observed by a bed partner.
+ESS total today was 11/24.
+
+PRIOR CARE
+The patient previously tried positional therapy.
+Earlier sleep testing: none reported by the patient.
+
+REQUEST
+Evaluation is for suspected obstructive sleep apnea.
+Order requested for attended in-laboratory polysomnography.

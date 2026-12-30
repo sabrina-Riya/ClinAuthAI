@@ -1,0 +1,42 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-P003B
+Sleep Clinic Intake Summary
+
+PATIENT
+Patient name: Carla633 Laura391 Nieto461
+Patient ID: 6b1822b1-94ae-8deb-ea28-ce79575c8d46
+Date of birth: 2002-01-01
+Sex: female
+
+RECORD HISTORY
+Most recent encounter date: 2026-09-29
+Encounter type: Patient encounter procedure (procedure)
+Most recent procedure: Intramuscular injection (procedure) on 2026-09-29
+
+CONDITIONS
+Active conditions on record:
+- Atopic dermatitis (disorder)
+
+MEDICATIONS
+Active medications on record:
+- Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 26.2 kg/m2
+Blood pressure (latest recorded): 111/80 mmHg
+
+SLEEP HISTORY
+Reason for visit: excessive daytime sleepiness and unrefreshing sleep.
+Symptoms have been present for 6 months.
+On snoring, the history is: loud nightly snoring.
+Bed partner report: breathing pauses observed by a bed partner.
+ESS total today was 12/24.
+
+PRIOR CARE
+The patient previously tried a fixed sleep schedule.
+Earlier sleep testing: none reported by the patient.
+
+REQUEST
+Evaluation is for suspected obstructive sleep apnea.
+Order requested for attended in-laboratory polysomnography.

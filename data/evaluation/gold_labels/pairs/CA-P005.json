@@ -1,0 +1,48 @@
+{
+  "pair_id": "CA-P005",
+  "document_ids": [
+    "CA-P005A",
+    "CA-P005B"
+  ],
+  "patient_id": "d5429a9a-4667-eb80-3139-a53a842f9ba9",
+  "conflicts": [
+    {
+      "field_name": "bmi",
+      "competing_values": [
+        {
+          "value": "29.4 kg/m2",
+          "evidence": "BMI (latest recorded): 29.4 kg/m2",
+          "source_document_id": "CA-P005A",
+          "page": 1,
+          "provenance": "synthea"
+        },
+        {
+          "value": "35.4 kg/m2",
+          "evidence": "BMI (latest recorded): 35.4 kg/m2",
+          "source_document_id": "CA-P005B",
+          "page": 1,
+          "provenance": "test_fixture"
+        }
+      ]
+    },
+    {
+      "field_name": "symptom_duration",
+      "competing_values": [
+        {
+          "value": "12 months",
+          "evidence": "Symptom duration: 12 months.",
+          "source_document_id": "CA-P005A",
+          "page": 1,
+          "provenance": "test_fixture"
+        },
+        {
+          "value": "24 months",
+          "evidence": "Symptoms have been present for 24 months.",
+          "source_document_id": "CA-P005B",
+          "page": 1,
+          "provenance": "test_fixture"
+        }
+      ]
+    }
+  ]
+}

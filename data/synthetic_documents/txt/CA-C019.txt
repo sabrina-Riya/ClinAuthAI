@@ -1,0 +1,48 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-C019
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Delila667 Jerrie417 Cremin516
+Patient ID: 4dea8315-a21f-e3dc-2a99-d6418fc0dfbe
+Date of birth: 1962-03-11
+Sex: female
+
+RECORD HISTORY
+Most recent encounter date: 2026-06-01
+Encounter type: Follow-up encounter (procedure)
+Most recent procedure: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) on 2026-05-31
+
+CONDITIONS
+Active conditions on record:
+- Body mass index 30+ - obesity (finding)
+- Chronic low back pain (finding)
+- Chronic neck pain (finding)
+- Chronic pain (finding)
+- Hyperlipidemia (disorder)
+- Localized, primary osteoarthritis of the hand (disorder)
+
+MEDICATIONS
+Active medications on record:
+- Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet
+- Simvastatin 10 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 27.6 kg/m2
+Blood pressure (latest recorded): 131/69 mmHg
+
+SLEEP HISTORY
+Chief complaint: repetitive limb movements during sleep with frequent awakenings.
+Symptom duration: 5 months.
+Snoring history: no snoring reported.
+Observed breathing: no breathing pauses observed by a bed partner.
+Epworth Sleepiness Scale score: 11/24.
+
+PRIOR CARE
+Previous treatment: a weight management program.
+Prior sleep study: none reported by the patient.
+
+REQUEST
+Suspected condition: periodic limb movement disorder.
+Requested test: attended in-laboratory polysomnography.

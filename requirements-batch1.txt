@@ -1,0 +1,7 @@
+pydantic>=2
+reportlab
+pymupdf
+pillow
+pytest
+# optional, for the OCR test (also needs the Tesseract program)
+pytesseract

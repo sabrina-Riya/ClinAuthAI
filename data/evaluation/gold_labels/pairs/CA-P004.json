@@ -1,0 +1,29 @@
+{
+  "pair_id": "CA-P004",
+  "document_ids": [
+    "CA-P004A",
+    "CA-P004B"
+  ],
+  "patient_id": "df19143f-0d22-4b89-cdf1-7af04659eb9b",
+  "conflicts": [
+    {
+      "field_name": "snoring",
+      "competing_values": [
+        {
+          "value": "loud nightly snoring",
+          "evidence": "Snoring history: loud nightly snoring.",
+          "source_document_id": "CA-P004A",
+          "page": 1,
+          "provenance": "test_fixture"
+        },
+        {
+          "value": "no snoring reported",
+          "evidence": "On snoring, the history is: no snoring reported.",
+          "source_document_id": "CA-P004B",
+          "page": 1,
+          "provenance": "test_fixture"
+        }
+      ]
+    }
+  ]
+}

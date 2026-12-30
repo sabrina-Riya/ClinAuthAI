@@ -1,0 +1,43 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-C009
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Carrol931 Luetta803 Lesch175
+Patient ID: 217885de-e8d1-30c0-c0a2-d2dbaabff7fd
+Date of birth: 1993-03-28
+Sex: female
+
+RECORD HISTORY
+Most recent encounter date: 2026-09-26
+Encounter type: Encounter for symptom (procedure)
+Most recent procedure: Screening for drug abuse (procedure) on 2025-06-15
+
+CONDITIONS
+Active conditions on record:
+- Body mass index 30+ - obesity (finding)
+- Tricuspid valve regurgitation (disorder)
+
+MEDICATIONS
+Active medications on record:
+- {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day]
+
+VITALS
+BMI (latest recorded): 30.1 kg/m2
+Blood pressure (latest recorded): 106/76 mmHg
+
+SLEEP HISTORY
+Chief complaint: excessive daytime sleepiness and unrefreshing sleep.
+Symptom duration: 17 months.
+Snoring history: loud nightly snoring.
+Observed breathing: breathing pauses observed by a bed partner.
+Epworth Sleepiness Scale score: 13/24.
+
+PRIOR CARE
+Previous treatment: an over-the-counter nasal strip.
+Prior sleep study: none reported by the patient.
+
+REQUEST
+Suspected condition: obstructive sleep apnea.
+Requested test: attended in-laboratory polysomnography.

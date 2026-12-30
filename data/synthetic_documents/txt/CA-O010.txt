@@ -1,0 +1,50 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-O010
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Charley358 Johnathan55 Wiza601
+Patient ID: 54551116-0811-e18b-7675-e260df85510c
+Date of birth: 1971-04-04
+Sex: male
+
+RECORD HISTORY
+Most recent encounter date: 2026-12-27
+Encounter type: Encounter for check up (procedure)
+Most recent procedure: Assessment of health and social care needs (procedure) on 2026-12-27
+
+CONDITIONS
+Active conditions on record:
+- Acute bacterial sinusitis (disorder)
+- Anemia (disorder)
+- Body mass index 30+ - obesity (finding)
+- Body mass index 40+ - severely obese (finding)
+- Chronic sinusitis (disorder)
+- Ischemic heart disease (disorder)
+- Loss of teeth (disorder)
+- Prediabetes (finding)
+
+MEDICATIONS
+Active medications on record:
+- 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+- Clopidogrel 75 MG Oral Tablet
+- Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+- Simvastatin 20 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 39.9 kg/m2
+
+SLEEP HISTORY
+Reason for visit: sudden daytime sleep episodes.
+Symptoms have been present for 7 months.
+Bed partner report: no breathing pauses observed by a bed partner.
+ESS total today was 16/24.
+
+PRIOR CARE
+The patient previously tried sleep hygiene counselling.
+Earlier sleep testing: none reported by the patient.
+
+REQUEST
+Evaluation is for suspected narcolepsy.
+Order requested for polysomnography followed by multiple sleep latency test.

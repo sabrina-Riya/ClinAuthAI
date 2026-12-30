@@ -1,0 +1,52 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-A004
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Dale454 Moises22 Breitenberg711
+Patient ID: 7b873af4-7cca-dc2c-961c-82691e8598c0
+Date of birth: 1950-11-02
+Sex: male
+
+RECORD HISTORY
+Most recent encounter date: 2026-11-07
+Encounter type: Encounter for check up (procedure)
+Most recent procedure: Colonoscopy (procedure) on 2026-11-07
+
+CONDITIONS
+Active conditions on record:
+- Body mass index 30+ - obesity (finding)
+- Chronic low back pain (finding)
+- Chronic neck pain (finding)
+- Chronic pain (finding)
+- Dependent drug abuse (disorder)
+- Ischemic heart disease (disorder)
+- Osteoarthritis of knee (disorder)
+
+MEDICATIONS
+Active medications on record:
+- 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+- Chlorpheniramine Maleate 2 MG/ML Oral Solution
+- Clopidogrel 75 MG Oral Tablet
+- Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+- Simvastatin 20 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 27.3 kg/m2
+Blood pressure (latest recorded): 111/69 mmHg
+
+SLEEP HISTORY
+Reason for visit: sudden daytime sleep episodes.
+Symptoms have been present for 13 months.
+On snoring, the history is: no snoring reported.
+Bed partner report: no breathing pauses observed by a bed partner.
+Epworth Sleepiness Scale score: approximately 12/24, form partly illegible.
+
+PRIOR CARE
+The patient previously tried a fixed sleep schedule.
+Earlier sleep testing: none reported by the patient.
+
+REQUEST
+Evaluation is for suspected narcolepsy.
+Order requested for polysomnography followed by multiple sleep latency test.

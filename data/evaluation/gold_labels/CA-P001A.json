@@ -1,0 +1,333 @@
+{
+  "document_id": "CA-P001A",
+  "pair_id": "CA-P001",
+  "category": "inconsistent",
+  "source_txt": "data/synthetic_documents/txt/CA-P001A.txt",
+  "synthetic_document": true,
+  "patient_id": "d00a17e9-2868-cd2a-b339-d455161b1be0",
+  "synthea_source_file": "Alisha974_Rufina863_Carter549_d00a17e9-2868-cd2a-b339-d455161b1be0.json",
+  "scenario": "osa",
+  "fields": {
+    "patient_name": {
+      "field_name": "patient_name",
+      "value": "Alisha974 Rufina863 Carter549",
+      "status": "explicit",
+      "evidence": "Patient name: Alisha974 Rufina863 Carter549",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Patient/d00a17e9-2868-cd2a-b339-d455161b1be0"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "patient_id": {
+      "field_name": "patient_id",
+      "value": "d00a17e9-2868-cd2a-b339-d455161b1be0",
+      "status": "explicit",
+      "evidence": "Patient ID: d00a17e9-2868-cd2a-b339-d455161b1be0",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Patient/d00a17e9-2868-cd2a-b339-d455161b1be0"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "date_of_birth": {
+      "field_name": "date_of_birth",
+      "value": "1973-09-10",
+      "status": "explicit",
+      "evidence": "Date of birth: 1973-09-10",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Patient/d00a17e9-2868-cd2a-b339-d455161b1be0"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "sex": {
+      "field_name": "sex",
+      "value": "female",
+      "status": "explicit",
+      "evidence": "Sex: female",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Patient/d00a17e9-2868-cd2a-b339-d455161b1be0"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "encounter_date": {
+      "field_name": "encounter_date",
+      "value": "2026-12-21",
+      "status": "explicit",
+      "evidence": "Most recent encounter date: 2026-12-21",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Encounter/d00a17e9-2868-cd2a-6258-52ee39dab5cc"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "encounter_type": {
+      "field_name": "encounter_type",
+      "value": "Follow-up encounter (procedure)",
+      "status": "explicit",
+      "evidence": "Encounter type: Follow-up encounter (procedure)",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Encounter/d00a17e9-2868-cd2a-6258-52ee39dab5cc"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "active_conditions": {
+      "field_name": "active_conditions",
+      "value": [
+        "Body mass index 30+ - obesity (finding)",
+        "Chronic low back pain (finding)",
+        "Chronic pain (finding)",
+        "Chronic sinusitis (disorder)",
+        "Dependent drug abuse (disorder)",
+        "Fibromyalgia (disorder)",
+        "Hyperlipidemia (disorder)"
+      ],
+      "status": "explicit",
+      "evidence": "Active conditions on record:\n- Body mass index 30+ - obesity (finding)\n- Chronic low back pain (finding)\n- Chronic pain (finding)\n- Chronic sinusitis (disorder)\n- Dependent drug abuse (disorder)\n- Fibromyalgia (disorder)\n- Hyperlipidemia (disorder)",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Condition/d00a17e9-2868-cd2a-f4a5-cb84d09a6a79",
+        "Condition/d00a17e9-2868-cd2a-f5b6-7a9ae05ebdf8",
+        "Condition/d00a17e9-2868-cd2a-07e6-991177fb47de",
+        "Condition/d00a17e9-2868-cd2a-cff6-dade9bcf73ee",
+        "Condition/d00a17e9-2868-cd2a-c79d-d4d7aa55f310",
+        "Condition/d00a17e9-2868-cd2a-b16d-c59684310d5f",
+        "Condition/d00a17e9-2868-cd2a-3498-676f120f3590"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "active_medications": {
+      "field_name": "active_medications",
+      "value": [
+        "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule",
+        "72 HR Fentanyl 0.025 MG/HR Transdermal System",
+        "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet",
+        "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "Simvastatin 10 MG Oral Tablet"
+      ],
+      "status": "explicit",
+      "evidence": "Active medications on record:\n- 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule\n- 72 HR Fentanyl 0.025 MG/HR Transdermal System\n- Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet\n- Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet\n- Simvastatin 10 MG Oral Tablet",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "MedicationRequest/d00a17e9-2868-cd2a-0634-180a6eda34de",
+        "MedicationRequest/d00a17e9-2868-cd2a-e81f-ea6b853d4a06",
+        "MedicationRequest/d00a17e9-2868-cd2a-83e6-5c3a0287d091",
+        "MedicationRequest/d00a17e9-2868-cd2a-2914-0d56806581a5",
+        "MedicationRequest/d00a17e9-2868-cd2a-03d1-559dddda470c"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "recent_procedure": {
+      "field_name": "recent_procedure",
+      "value": "Oral health education (procedure) on 2026-12-14",
+      "status": "explicit",
+      "evidence": "Most recent procedure: Oral health education (procedure) on 2026-12-14",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Procedure/d00a17e9-2868-cd2a-7d54-9ea03c1d5b2c"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "bmi": {
+      "field_name": "bmi",
+      "value": "30.0 kg/m2",
+      "status": "explicit",
+      "evidence": "BMI (latest recorded): 30.0 kg/m2",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Observation/d00a17e9-2868-cd2a-9b30-5dd4368ad8aa"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "blood_pressure": {
+      "field_name": "blood_pressure",
+      "value": "132/80 mmHg",
+      "status": "explicit",
+      "evidence": "Blood pressure (latest recorded): 132/80 mmHg",
+      "provenance": "synthea",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Observation/d00a17e9-2868-cd2a-d7d0-2c9cfab898fc"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "chief_complaint": {
+      "field_name": "chief_complaint",
+      "value": "excessive daytime sleepiness and unrefreshing sleep",
+      "status": "explicit",
+      "evidence": "Chief complaint: excessive daytime sleepiness and unrefreshing sleep.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "symptom_duration": {
+      "field_name": "symptom_duration",
+      "value": "8 months",
+      "status": "conflicting",
+      "evidence": "Symptom duration: 8 months.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": [
+        {
+          "value": "8 months",
+          "evidence": "Symptom duration: 8 months.",
+          "source_document_id": "CA-P001A",
+          "page": 1,
+          "provenance": "test_fixture"
+        },
+        {
+          "value": "26 months",
+          "evidence": "Symptoms have been present for 26 months.",
+          "source_document_id": "CA-P001B",
+          "page": 1,
+          "provenance": "test_fixture"
+        }
+      ]
+    },
+    "snoring": {
+      "field_name": "snoring",
+      "value": "loud nightly snoring",
+      "status": "explicit",
+      "evidence": "Snoring history: loud nightly snoring.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "witnessed_apneas": {
+      "field_name": "witnessed_apneas",
+      "value": "breathing pauses observed by a bed partner",
+      "status": "explicit",
+      "evidence": "Observed breathing: breathing pauses observed by a bed partner.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "epworth_score": {
+      "field_name": "epworth_score",
+      "value": "11/24",
+      "status": "explicit",
+      "evidence": "Epworth Sleepiness Scale score: 11/24.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "previous_treatment": {
+      "field_name": "previous_treatment",
+      "value": "positional therapy",
+      "status": "explicit",
+      "evidence": "Previous treatment: positional therapy.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "prior_sleep_study": {
+      "field_name": "prior_sleep_study",
+      "value": "none reported by the patient",
+      "status": "explicit",
+      "evidence": "Prior sleep study: none reported by the patient.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "suspected_condition": {
+      "field_name": "suspected_condition",
+      "value": "obstructive sleep apnea",
+      "status": "explicit",
+      "evidence": "Suspected condition: obstructive sleep apnea.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "requested_test": {
+      "field_name": "requested_test",
+      "value": "attended in-laboratory polysomnography",
+      "status": "explicit",
+      "evidence": "Requested test: attended in-laboratory polysomnography.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-P001A",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "document_id": "CA-C020",
+  "pair_id": null,
+  "category": "complete",
+  "source_txt": "data/synthetic_documents/txt/CA-C020.txt",
+  "synthetic_document": true,
+  "patient_id": "94a2ec2e-f8c0-088b-0451-41f35054ece7",
+  "synthea_source_file": "Alexis664_Hickle134_94a2ec2e-f8c0-088b-0451-41f35054ece7.json",
+  "scenario": "narcolepsy",
+  "fields": {
+    "patient_name": {
+      "field_name": "patient_name",
+      "value": "Alexis664 Raymond398 Hickle134",
+      "status": "explicit",
+      "evidence": "Patient name: Alexis664 Raymond398 Hickle134",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Patient/94a2ec2e-f8c0-088b-0451-41f35054ece7"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "patient_id": {
+      "field_name": "patient_id",
+      "value": "94a2ec2e-f8c0-088b-0451-41f35054ece7",
+      "status": "explicit",
+      "evidence": "Patient ID: 94a2ec2e-f8c0-088b-0451-41f35054ece7",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Patient/94a2ec2e-f8c0-088b-0451-41f35054ece7"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "date_of_birth": {
+      "field_name": "date_of_birth",
+      "value": "1990-06-29",
+      "status": "explicit",
+      "evidence": "Date of birth: 1990-06-29",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Patient/94a2ec2e-f8c0-088b-0451-41f35054ece7"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "sex": {
+      "field_name": "sex",
+      "value": "male",
+      "status": "explicit",
+      "evidence": "Sex: male",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Patient/94a2ec2e-f8c0-088b-0451-41f35054ece7"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "encounter_date": {
+      "field_name": "encounter_date",
+      "value": "2026-09-25",
+      "status": "explicit",
+      "evidence": "Most recent encounter date: 2026-09-25",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Encounter/94a2ec2e-f8c0-088b-7f3d-e6c8b7c20a64"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "encounter_type": {
+      "field_name": "encounter_type",
+      "value": "General examination of patient (procedure)",
+      "status": "explicit",
+      "evidence": "Encounter type: General examination of patient (procedure)",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Encounter/94a2ec2e-f8c0-088b-7f3d-e6c8b7c20a64"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "active_conditions": {
+      "field_name": "active_conditions",
+      "value": [
+        "Aortic valve stenosis (disorder)",
+        "Body mass index 30+ - obesity (finding)",
+        "Essential hypertension (disorder)"
+      ],
+      "status": "explicit",
+      "evidence": "Active conditions on record:\n- Aortic valve stenosis (disorder)\n- Body mass index 30+ - obesity (finding)\n- Essential hypertension (disorder)",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Condition/94a2ec2e-f8c0-088b-71c9-9ff7f5bc4941",
+        "Condition/94a2ec2e-f8c0-088b-74bc-8d301bff8ca5",
+        "Condition/94a2ec2e-f8c0-088b-d95e-ca204f0e1849"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "active_medications": {
+      "field_name": "active_medications",
+      "value": [
+        "amLODIPine 2.5 MG Oral Tablet"
+      ],
+      "status": "explicit",
+      "evidence": "Active medications on record:\n- amLODIPine 2.5 MG Oral Tablet",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "MedicationRequest/94a2ec2e-f8c0-088b-1c3e-466839af9a27"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "recent_procedure": {
+      "field_name": "recent_procedure",
+      "value": "Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) on 2026-09-25",
+      "status": "explicit",
+      "evidence": "Most recent procedure: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) on 2026-09-25",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Procedure/94a2ec2e-f8c0-088b-e14f-4f31b954a6e9"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "bmi": {
+      "field_name": "bmi",
+      "value": "30.3 kg/m2",
+      "status": "explicit",
+      "evidence": "BMI (latest recorded): 30.3 kg/m2",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Observation/94a2ec2e-f8c0-088b-6d15-a6042da9335c"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "blood_pressure": {
+      "field_name": "blood_pressure",
+      "value": "139/105 mmHg",
+      "status": "explicit",
+      "evidence": "Blood pressure (latest recorded): 139/105 mmHg",
+      "provenance": "synthea",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [
+        "Observation/94a2ec2e-f8c0-088b-3b46-b688b1d7344f"
+      ],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "chief_complaint": {
+      "field_name": "chief_complaint",
+      "value": "sudden daytime sleep episodes",
+      "status": "explicit",
+      "evidence": "Reason for visit: sudden daytime sleep episodes.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "symptom_duration": {
+      "field_name": "symptom_duration",
+      "value": "7 months",
+      "status": "explicit",
+      "evidence": "Symptoms have been present for 7 months.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "snoring": {
+      "field_name": "snoring",
+      "value": "no snoring reported",
+      "status": "explicit",
+      "evidence": "On snoring, the history is: no snoring reported.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "witnessed_apneas": {
+      "field_name": "witnessed_apneas",
+      "value": "no breathing pauses observed by a bed partner",
+      "status": "explicit",
+      "evidence": "Bed partner report: no breathing pauses observed by a bed partner.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "epworth_score": {
+      "field_name": "epworth_score",
+      "value": "16/24",
+      "status": "explicit",
+      "evidence": "ESS total today was 16/24.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "previous_treatment": {
+      "field_name": "previous_treatment",
+      "value": "sleep hygiene counselling",
+      "status": "explicit",
+      "evidence": "The patient previously tried sleep hygiene counselling.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "prior_sleep_study": {
+      "field_name": "prior_sleep_study",
+      "value": "none reported by the patient",
+      "status": "explicit",
+      "evidence": "Earlier sleep testing: none reported by the patient.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "suspected_condition": {
+      "field_name": "suspected_condition",
+      "value": "narcolepsy",
+      "status": "explicit",
+      "evidence": "Evaluation is for suspected narcolepsy.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    },
+    "requested_test": {
+      "field_name": "requested_test",
+      "value": "polysomnography followed by multiple sleep latency test",
+      "status": "explicit",
+      "evidence": "Order requested for polysomnography followed by multiple sleep latency test.",
+      "provenance": "test_fixture",
+      "source_document_id": "CA-C020",
+      "page": 1,
+      "extraction_method": "gold_by_construction",
+      "source_resources": [],
+      "in_document_status": "explicit",
+      "competing_values": null
+    }
+  }
+}

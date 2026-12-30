@@ -1,0 +1,29 @@
+{
+  "pair_id": "CA-P001",
+  "document_ids": [
+    "CA-P001A",
+    "CA-P001B"
+  ],
+  "patient_id": "d00a17e9-2868-cd2a-b339-d455161b1be0",
+  "conflicts": [
+    {
+      "field_name": "symptom_duration",
+      "competing_values": [
+        {
+          "value": "8 months",
+          "evidence": "Symptom duration: 8 months.",
+          "source_document_id": "CA-P001A",
+          "page": 1,
+          "provenance": "test_fixture"
+        },
+        {
+          "value": "26 months",
+          "evidence": "Symptoms have been present for 26 months.",
+          "source_document_id": "CA-P001B",
+          "page": 1,
+          "provenance": "test_fixture"
+        }
+      ]
+    }
+  ]
+}

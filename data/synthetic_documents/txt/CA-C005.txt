@@ -1,0 +1,49 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-C005
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Aurora248 Marylou497 Wolff180
+Patient ID: 4c9adcd2-2ab4-6fa7-c8b2-801a134792f9
+Date of birth: 1981-03-24
+Sex: female
+
+RECORD HISTORY
+Most recent encounter date: 2026-08-09
+Encounter type: Encounter for symptom (procedure)
+Most recent procedure: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) on 2026-04-28
+
+CONDITIONS
+Active conditions on record:
+- Anemia (disorder)
+- Body mass index 30+ - obesity (finding)
+- Chronic low back pain (finding)
+- Chronic neck pain (finding)
+- Chronic pain (finding)
+- Chronic sinusitis (disorder)
+- Prediabetes (finding)
+
+MEDICATIONS
+Active medications on record:
+- Acetaminophen 325 MG Oral Tablet [Tylenol]
+- ferrous sulfate 325 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 30.6 kg/m2
+Blood pressure (latest recorded): 119/79 mmHg
+
+SLEEP HISTORY
+Chief complaint: excessive daytime sleepiness and unrefreshing sleep.
+Symptom duration: 11 months.
+Snoring history: loud nightly snoring.
+Observed breathing: breathing pauses observed by a bed partner.
+Epworth Sleepiness Scale score: 14/24.
+
+PRIOR CARE
+Previous treatment: sleep hygiene counselling.
+Prior sleep study: none reported by the patient.
+
+REQUEST
+Suspected condition: obstructive sleep apnea.
+Requested test: attended in-laboratory polysomnography.

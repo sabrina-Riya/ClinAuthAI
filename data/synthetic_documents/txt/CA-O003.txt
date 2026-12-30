@@ -1,0 +1,47 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-O003
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Bella510 Tresa661 Ratke343
+Patient ID: f9134614-edaa-875b-0f05-a35057549d27
+Date of birth: 1966-04-25
+Sex: female
+
+RECORD HISTORY
+Most recent encounter date: 2026-07-06
+Encounter type: Encounter for check up (procedure)
+Most recent procedure: Oral health education (procedure) on 2026-07-06
+
+CONDITIONS
+Active conditions on record:
+- Anemia (disorder)
+- Body mass index 30+ - obesity (finding)
+- Osteoarthritis of knee (disorder)
+- Prediabetes (finding)
+- Recurrent urinary tract infection (disorder)
+
+MEDICATIONS
+Active medications on record:
+- Naproxen sodium 220 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 28.8 kg/m2
+Blood pressure (latest recorded): 123/71 mmHg
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Document ID: CA-O003 (continued)
+
+SLEEP HISTORY
+Chief complaint: sudden daytime sleep episodes.
+Symptom duration: 4 months.
+Snoring history: no snoring reported.
+Observed breathing: no breathing pauses observed by a bed partner.
+
+PRIOR CARE
+Previous treatment: a fixed sleep schedule.
+Prior sleep study: none reported by the patient.
+
+REQUEST
+Suspected condition: narcolepsy.
+Requested test: polysomnography followed by multiple sleep latency test.

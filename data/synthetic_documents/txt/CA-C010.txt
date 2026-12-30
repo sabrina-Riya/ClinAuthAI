@@ -1,0 +1,46 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-C010
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Cary869 Ramonita441 Daniel959
+Patient ID: c3f256e7-98bd-8bc1-6a02-f06e21dec634
+Date of birth: 2007-05-25
+Sex: female
+
+RECORD HISTORY
+Most recent encounter date: 2026-10-03
+Encounter type: Encounter for symptom (procedure)
+Most recent procedure: Patient discharge (procedure) on 2026-10-03
+
+CONDITIONS
+Active conditions on record:
+- Anemia (disorder)
+- Chronic neck pain (finding)
+- Chronic pain (finding)
+- Chronic sinusitis (disorder)
+- Prediabetes (finding)
+
+MEDICATIONS
+Active medications on record:
+- {7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique]
+
+VITALS
+BMI (latest recorded): 17.9 kg/m2
+Blood pressure (latest recorded): 141/97 mmHg
+
+SLEEP HISTORY
+Reason for visit: repetitive limb movements during sleep with frequent awakenings.
+Symptoms have been present for 12 months.
+On snoring, the history is: no snoring reported.
+Bed partner report: no breathing pauses observed by a bed partner.
+ESS total today was 12/24.
+
+PRIOR CARE
+The patient previously tried sleep hygiene counselling.
+Earlier sleep testing: none reported by the patient.
+
+REQUEST
+Evaluation is for suspected periodic limb movement disorder.
+Order requested for attended in-laboratory polysomnography.

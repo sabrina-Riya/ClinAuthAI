@@ -1,0 +1,45 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-C018
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Darrin898 Maria750 O'Connell601
+Patient ID: 0df9b08d-4f39-8ef9-a545-c61059301914
+Date of birth: 2004-05-07
+Sex: male
+
+RECORD HISTORY
+Most recent encounter date: 2026-11-19
+Encounter type: Emergency room admission (procedure)
+Most recent procedure: Pre-discharge assessment (procedure) on 2026-12-21
+
+CONDITIONS
+Active conditions on record:
+- Chronic sinusitis (disorder)
+- Injury of neck (disorder)
+- Whiplash injury to neck (disorder)
+
+MEDICATIONS
+Active medications on record:
+- Acetaminophen 325 MG Oral Tablet
+- Meperidine Hydrochloride 50 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 23.8 kg/m2
+Blood pressure (latest recorded): 111/77 mmHg
+
+SLEEP HISTORY
+Reason for visit: excessive daytime sleepiness and unrefreshing sleep.
+Symptoms have been present for 10 months.
+On snoring, the history is: loud nightly snoring.
+Bed partner report: breathing pauses observed by a bed partner.
+ESS total today was 18/24.
+
+PRIOR CARE
+The patient previously tried a fixed sleep schedule.
+Earlier sleep testing: none reported by the patient.
+
+REQUEST
+Evaluation is for suspected obstructive sleep apnea.
+Order requested for attended in-laboratory polysomnography.

@@ -1,0 +1,317 @@
+{
+  "CA-A001.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-A001.txt",
+    "type": "scanned",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-A001.json"
+  },
+  "CA-A002.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-A002.txt",
+    "type": "varied_layout",
+    "layout": "letter",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-A002.json"
+  },
+  "CA-A003.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-A003.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-A003.json"
+  },
+  "CA-A004.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-A004.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-A004.json"
+  },
+  "CA-A005.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-A005.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-A005.json"
+  },
+  "CA-C001.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C001.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C001.json"
+  },
+  "CA-C002.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C002.txt",
+    "type": "multipage",
+    "layout": "plain",
+    "pages": 2,
+    "gold_label": "data/evaluation/gold_labels/CA-C002.json"
+  },
+  "CA-C003.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C003.txt",
+    "type": "varied_layout",
+    "layout": "sidebar",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C003.json"
+  },
+  "CA-C004.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C004.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C004.json"
+  },
+  "CA-C005.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C005.txt",
+    "type": "scanned",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C005.json"
+  },
+  "CA-C006.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C006.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C006.json"
+  },
+  "CA-C007.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C007.txt",
+    "type": "multipage",
+    "layout": "plain",
+    "pages": 2,
+    "gold_label": "data/evaluation/gold_labels/CA-C007.json"
+  },
+  "CA-C008.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C008.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C008.json"
+  },
+  "CA-C009.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C009.txt",
+    "type": "varied_layout",
+    "layout": "boxed",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C009.json"
+  },
+  "CA-C010.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C010.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C010.json"
+  },
+  "CA-C011.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C011.txt",
+    "type": "scanned",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C011.json"
+  },
+  "CA-C012.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C012.txt",
+    "type": "multipage",
+    "layout": "plain",
+    "pages": 2,
+    "gold_label": "data/evaluation/gold_labels/CA-C012.json"
+  },
+  "CA-C013.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C013.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C013.json"
+  },
+  "CA-C014.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C014.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C014.json"
+  },
+  "CA-C015.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C015.txt",
+    "type": "varied_layout",
+    "layout": "table",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C015.json"
+  },
+  "CA-C016.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C016.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C016.json"
+  },
+  "CA-C017.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C017.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C017.json"
+  },
+  "CA-C018.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C018.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C018.json"
+  },
+  "CA-C019.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C019.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C019.json"
+  },
+  "CA-C020.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-C020.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-C020.json"
+  },
+  "CA-O001.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-O001.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-O001.json"
+  },
+  "CA-O002.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-O002.txt",
+    "type": "scanned",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-O002.json"
+  },
+  "CA-O003.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-O003.txt",
+    "type": "multipage",
+    "layout": "plain",
+    "pages": 2,
+    "gold_label": "data/evaluation/gold_labels/CA-O003.json"
+  },
+  "CA-O004.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-O004.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-O004.json"
+  },
+  "CA-O005.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-O005.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-O005.json"
+  },
+  "CA-O006.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-O006.txt",
+    "type": "multipage",
+    "layout": "plain",
+    "pages": 2,
+    "gold_label": "data/evaluation/gold_labels/CA-O006.json"
+  },
+  "CA-O007.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-O007.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-O007.json"
+  },
+  "CA-O008.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-O008.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-O008.json"
+  },
+  "CA-O009.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-O009.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-O009.json"
+  },
+  "CA-O010.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-O010.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-O010.json"
+  },
+  "CA-P001A.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-P001A.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-P001A.json"
+  },
+  "CA-P001B.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-P001B.txt",
+    "type": "scanned",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-P001B.json"
+  },
+  "CA-P002A.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-P002A.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-P002A.json"
+  },
+  "CA-P002B.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-P002B.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-P002B.json"
+  },
+  "CA-P003A.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-P003A.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-P003A.json"
+  },
+  "CA-P003B.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-P003B.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-P003B.json"
+  },
+  "CA-P004A.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-P004A.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-P004A.json"
+  },
+  "CA-P004B.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-P004B.txt",
+    "type": "varied_layout",
+    "layout": "columns",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-P004B.json"
+  },
+  "CA-P005A.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-P005A.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-P005A.json"
+  },
+  "CA-P005B.pdf": {
+    "source_txt": "data/synthetic_documents/txt/CA-P005B.txt",
+    "type": "digital",
+    "layout": "plain",
+    "pages": 1,
+    "gold_label": "data/evaluation/gold_labels/CA-P005B.json"
+  }
+}

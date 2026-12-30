@@ -1,0 +1,46 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-P005B
+Sleep Clinic Intake Summary
+
+PATIENT
+Patient name: Chia293 Glover433
+Patient ID: d5429a9a-4667-eb80-3139-a53a842f9ba9
+Date of birth: 1982-02-17
+Sex: female
+
+RECORD HISTORY
+Most recent encounter date: 2026-12-16
+Encounter type: Patient encounter procedure (procedure)
+Most recent procedure: Replacement of contraceptive intrauterine device (procedure) on 2026-12-16
+
+CONDITIONS
+Active conditions on record:
+- Anemia (disorder)
+- Body mass index 30+ - obesity (finding)
+- Chronic sinusitis (disorder)
+- Essential hypertension (disorder)
+- Prediabetes (finding)
+
+MEDICATIONS
+Active medications on record:
+- Hydrochlorothiazide 25 MG Oral Tablet
+
+VITALS
+BMI (latest recorded): 35.4 kg/m2
+Blood pressure (latest recorded): 131/88 mmHg
+
+SLEEP HISTORY
+Reason for visit: repetitive limb movements during sleep with frequent awakenings.
+Symptoms have been present for 24 months.
+On snoring, the history is: no snoring reported.
+Bed partner report: no breathing pauses observed by a bed partner.
+ESS total today was 15/24.
+
+PRIOR CARE
+The patient previously tried an over-the-counter nasal strip.
+Earlier sleep testing: none reported by the patient.
+
+REQUEST
+Evaluation is for suspected periodic limb movement disorder.
+Order requested for attended in-laboratory polysomnography.

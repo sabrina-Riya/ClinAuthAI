@@ -1,0 +1,44 @@
+SYNTHETIC TEST DOCUMENT - NOT FOR CLINICAL USE
+Record history: Synthea synthetic data. Sleep-related statements: test fixtures.
+Document ID: CA-C016
+Sleep Medicine Referral Note
+
+PATIENT
+Patient name: Cody889 Schaefer657
+Patient ID: f45b47f9-1619-e609-def0-50778e1706f9
+Date of birth: 1972-07-15
+Sex: male
+
+RECORD HISTORY
+Most recent encounter date: 2026-08-22
+Encounter type: Encounter for check up (procedure)
+Most recent procedure: Oral health education (procedure) on 2026-08-22
+
+CONDITIONS
+Active conditions on record:
+- Anemia (disorder)
+- Body mass index 30+ - obesity (finding)
+- Prediabetes (finding)
+
+MEDICATIONS
+Active medications on record:
+- Vitamin B12 5 MG/ML Injectable Solution
+
+VITALS
+BMI (latest recorded): 30.2 kg/m2
+Blood pressure (latest recorded): 111/88 mmHg
+
+SLEEP HISTORY
+Reason for visit: excessive daytime sleepiness and unrefreshing sleep.
+Symptoms have been present for 8 months.
+On snoring, the history is: loud nightly snoring.
+Bed partner report: breathing pauses observed by a bed partner.
+ESS total today was 11/24.
+
+PRIOR CARE
+The patient previously tried sleep hygiene counselling.
+Earlier sleep testing: none reported by the patient.
+
+REQUEST
+Evaluation is for suspected obstructive sleep apnea.
+Order requested for attended in-laboratory polysomnography.
