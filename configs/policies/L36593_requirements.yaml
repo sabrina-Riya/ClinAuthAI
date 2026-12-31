@@ -1,0 +1,99 @@
+# Manually mapped from LCD L36593 v37. NOT reviewed by a human or clinician.
+# source_quote is verbatim from source_page (whitespace may differ at line wraps).
+# description and extraction_fields are this project's reading, not policy text: a
+# documented field means related text was found, never that the requirement is satisfied.
+# Not mapped: billing/coding and accreditation articles (not supplied), non-coverage
+# decisions (e.g. chronic insomnia), test performance, facility and staff credentials.
+policy_id: "L36593"
+version: "37"
+effective_date: "2025-03-20"
+requirements:
+  - requirement_id: L36593-DOC-NECESSITY
+    description: Medical record documents necessity for each date of service.
+    applies_to: all
+    source_page: 13
+    source_quote: "The patient's medical record must document the medical necessity of services performed for each date of service submitted on a claim"
+    extraction_fields: [encounter_date, chief_complaint, suspected_condition, requested_test]
+    check: field_presence
+    verification_status: pending_human_review
+  - requirement_id: L36593-COND-EVIDENCE
+    description: Clinical evidence of a listed condition.
+    applies_to: all
+    source_page: 5
+    source_quote: "Diagnostic testing will only be covered if the patient demonstrates clinical evidence of 1 or more of the following conditions:"
+    extraction_fields: [suspected_condition, chief_complaint]
+    check: field_presence
+    verification_status: pending_human_review
+  - requirement_id: L36593-ORDERING
+    description: Test ordered by a treating physician or practitioner. No extracted field covers the orderer.
+    applies_to: all
+    source_page: 4
+    source_quote: "diagnostic tests may only be ordered by the treating physician"
+    extraction_fields: []
+    check: manual_review
+    verification_status: pending_human_review
+  - requirement_id: L36593-NARC-SEVERITY
+    description: Narcolepsy symptoms severe enough to interfere with well-being and health.
+    applies_to: narcolepsy
+    source_page: 13
+    source_quote: "documentation that narcolepsy symptoms are severe enough to interfere with the patient's well-being and health."
+    extraction_fields: [chief_complaint, symptom_duration, epworth_score]
+    check: manual_review
+    verification_status: pending_human_review
+  - requirement_id: L36593-SLEEPINESS-SCALE
+    description: Sleepiness scale used before a sleep study. The sentence continues onto page 10.
+    applies_to: all
+    source_page: 9
+    source_quote: "Other causes of sleepiness should be ruled out via a sleepiness scale before"
+    extraction_fields: [epworth_score]
+    check: field_presence
+    verification_status: pending_human_review
+  - requirement_id: L36593-SNORING
+    description: Snoring alone is not an indication; reviewer looks for other findings. Treating witnessed apneas as such a finding is this project's mapping, not LCD wording.
+    applies_to: sleep_apnea
+    source_page: 9
+    source_quote: "Snoring and nasal obstructive signs and symptoms are not, in and of themselves, indications for PSG"
+    extraction_fields: [snoring, witnessed_apneas, chief_complaint]
+    check: manual_review
+    verification_status: pending_human_review
+  - requirement_id: L36593-REPEAT-APNEA
+    description: A repeated sleep apnea test needs documented justification.
+    applies_to: sleep_apnea
+    only_if: prior_study_reported
+    source_page: 7
+    source_quote: "Repeat PSG or HST for diagnosing sleep apnea requires documentation justifying the medical necessity for the repeated test."
+    extraction_fields: [prior_sleep_study]
+    check: manual_review
+    verification_status: pending_human_review
+  - requirement_id: L36593-PLMD
+    description: Complaints of repetitive limb movements and associated sleep disturbance.
+    applies_to: plmd
+    source_page: 8
+    source_quote: "PSG is indicated when a diagnosis of PLMD is considered because of complaints by the patient or an observer of repetitive limb movements during sleep"
+    extraction_fields: [chief_complaint]
+    check: field_presence
+    verification_status: pending_human_review
+  - requirement_id: L36593-PARASOMNIA
+    description: Seizure disorder ruled out and history of harmful episodes. No extracted field covers either.
+    applies_to: parasomnia
+    source_page: 7
+    source_quote: "When the clinical evaluation and results of standard EEG have ruled out a seizure disorder;"
+    extraction_fields: []
+    check: manual_review
+    verification_status: pending_human_review
+  - requirement_id: L36593-HST-ASSESSMENT
+    description: Home sleep testing alongside face-to-face assessment, Epworth scale and physical examination.
+    applies_to: home_test
+    source_page: 9
+    source_quote: "HSTs may be used in addition to a face-to-face clinical assessment by the treating physician, Epworth Sleepiness Scale, and physical examination to diagnose OSA"
+    extraction_fields: [encounter_type, epworth_score]
+    check: manual_review
+    verification_status: pending_human_review
+  - requirement_id: L36593-HST-COMORBIDITY
+    description: Reviewer checks listed comorbidities before home sleep testing.
+    applies_to: home_test
+    source_page: 9
+    source_quote: "HST is not covered for patients with certain medical comorbidities, including:"
+    extraction_fields: [active_conditions, active_medications]
+    check: manual_review
+    verification_status: pending_human_review

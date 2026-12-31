@@ -1,0 +1,190 @@
+{
+  "policy_id": "L36593",
+  "version": "37",
+  "authoring": "Queries and relevance labels written by the AI assistant from the parsed chunks; not reviewed by a human or clinician.",
+  "verification_status": "pending_human_review",
+  "queries": [
+    {
+      "query_id": "Q01",
+      "query": "How long must sleep be monitored for a test to count as a sleep study?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p04-c02"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "query": "Who is allowed to order diagnostic tests for Medicare patients?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p04-c01"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "query": "Does sleep have to be staged for the test to be billed as polysomnography?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p04-c03"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "query": "Which electrodes and channels record muscle activity under the chin and heart rhythm?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p05-c01"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "query": "Where can sleep studies be carried out and must a technologist be present?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p05-c02"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "query": "What tests confirm excessive sleep attacks with a daytime nap protocol?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p05-c04"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "query": "When can a narcolepsy study be repeated after a failed first night?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p06-c01"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "query": "Which home monitoring device types can be used to diagnose apnea?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p06-c02"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "query": "What anatomical factors cause the airway to become blocked during sleep?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p06-c02"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "query": "Requirements for combining diagnosis and CPAP titration in a single night",
+      "relevant_chunk_ids": [
+        "L36593-v37-p06-c03",
+        "L36593-v37-p07-c01"
+      ]
+    },
+    {
+      "query_id": "Q11",
+      "query": "Is another study justified after a patient on CPAP gains or loses a lot of weight?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p07-c02",
+        "L36593-v37-p07-c01"
+      ]
+    },
+    {
+      "query_id": "Q12",
+      "query": "When is overnight testing appropriate for violent behaviour during sleep that injures someone?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p07-c03"
+      ]
+    },
+    {
+      "query_id": "Q13",
+      "query": "Should a patient with chronic obstructive lung disease and low night-time oxygen get a sleep study?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p08-c02",
+        "L36593-v37-p10-c01"
+      ]
+    },
+    {
+      "query_id": "Q14",
+      "query": "Testing for repetitive leg jerks at night with frequent awakenings",
+      "relevant_chunk_ids": [
+        "L36593-v37-p08-c04",
+        "L36593-v37-p08-c03"
+      ]
+    },
+    {
+      "query_id": "Q15",
+      "query": "Which medical conditions rule out unattended portable home testing?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p09-c02",
+        "L36593-v37-p09-c01"
+      ]
+    },
+    {
+      "query_id": "Q16",
+      "query": "Qualifications of the person who scores a home sleep test",
+      "relevant_chunk_ids": [
+        "L36593-v37-p09-c03"
+      ]
+    },
+    {
+      "query_id": "Q17",
+      "query": "Is testing covered for long-term difficulty falling asleep?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p09-c04"
+      ]
+    },
+    {
+      "query_id": "Q18",
+      "query": "Is loud snoring alone enough to order a study?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p09-c04"
+      ]
+    },
+    {
+      "query_id": "Q19",
+      "query": "Are jet lag and shift work sleep problems eligible for testing?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p10-c02"
+      ]
+    },
+    {
+      "query_id": "Q20",
+      "query": "Is wrist actigraphy paid separately?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p10-c02"
+      ]
+    },
+    {
+      "query_id": "Q21",
+      "query": "Which organizations can accredit a sleep laboratory?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p10-c03",
+        "L36593-v37-p11-c01"
+      ]
+    },
+    {
+      "query_id": "Q22",
+      "query": "What board certification does the interpreting physician need?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p11-c02",
+        "L36593-v37-p11-c03"
+      ]
+    },
+    {
+      "query_id": "Q23",
+      "query": "What must the medical record show for each date of service?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p13-c03"
+      ]
+    },
+    {
+      "query_id": "Q24",
+      "query": "Documentation that sleepiness attacks harm the patient's daily well-being",
+      "relevant_chunk_ids": [
+        "L36593-v37-p13-c03"
+      ]
+    },
+    {
+      "query_id": "Q25",
+      "query": "How many nights of testing are usually enough for sleep apnea?",
+      "relevant_chunk_ids": [
+        "L36593-v37-p13-c04"
+      ]
+    }
+  ]
+}
