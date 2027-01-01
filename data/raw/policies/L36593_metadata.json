@@ -1,0 +1,13 @@
+{
+  "policy_id": "L36593",
+  "version": "37",
+  "title": "Polysomnography",
+  "source": "CMS Medicare Coverage Database",
+  "document_type": "LCD",
+  "jurisdiction": "Palmetto GBA (J-J, J-M: AL, GA, TN, SC, VA, WV, NC)",
+  "effective_date": "2025-03-20",
+  "retrieval_date": "2026-12-30",
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=36593&ver=37",
+  "source_file": "LCD-L36593-v37.pdf",
+  "sha256": "4eac3f64fa8ea2b4126d1fc157c76fd283f0055e93f2233322dfc46ebb9d2675"
+}
