@@ -1,0 +1,41 @@
+...........................................F............................ [ 32%]
+........................................................................ [ 64%]
+........................................................................ [ 96%]
+.......                                                                  [100%]
+=================================== FAILURES ===================================
+___________________ test_synthea_values_trace_to_raw_bundle ____________________
+
+    def test_synthea_values_trace_to_raw_bundle() -> None:
+        cache: dict[str, dict] = {}
+        for record in RECORDS.values():
+            name = record.synthea_source_file
+            if name not in cache:
+>               bundle = json.loads((SYNTHEA / name).read_text(encoding="utf-8"))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_synthetic_dataset.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.12/pathlib.py:1029: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/tmp/full/data/raw/synthea/Aurora248_Marylou497_Wolff180_4c9adcd2-2ab4-6fa7-c8b2-801a134792f9.json')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/tmp/full/data/raw/synthea/Aurora248_Marylou497_Wolff180_4c9adcd2-2ab4-6fa7-c8b2-801a134792f9.json'
+
+/usr/lib/python3.12/pathlib.py:1015: FileNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_synthetic_dataset.py::test_synthea_values_trace_to_raw_bundle
+1 failed, 222 passed in 15.58s

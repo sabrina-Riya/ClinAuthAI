@@ -1,0 +1,53 @@
+{
+  "disclaimer": "PROTOTYPE - SYNTHETIC DATA ONLY - NOT FOR CLINICAL USE. This system does not diagnose, recommend treatment, or approve or deny care or coverage. All findings require human review.",
+  "policy": {
+    "policy_id": "L36593",
+    "version": "37",
+    "title": "Polysomnography",
+    "jurisdiction": "Palmetto GBA (J-J, J-M: AL, GA, TN, SC, VA, WV, NC)",
+    "effective_date": "2025-03-20",
+    "retrieval_date": "2026-12-30",
+    "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=36593&ver=37"
+  },
+  "vector_backend": "tfidf_fallback",
+  "fallback_reason": "embeddings disabled by caller",
+  "notice": "Prototype output - not for clinical use. Not a coverage or eligibility decision. Policy applicability (payer, jurisdiction, date of service) is not verified.",
+  "passages": [
+    {
+      "chunk_id": "L36593-v37-p09-c04",
+      "policy_id": "L36593",
+      "version": "37",
+      "effective_date": "2025-03-20",
+      "page": 9,
+      "heading": "PSG, HST and MSLT are not covered in the following situations:",
+      "text": "PSG, HST and MSLT are not covered in the following situations:\n1. For the diagnosis of patients with chronic insomnia.\nSnoring and nasal obstructive signs and symptoms are not, in and of themselves, indications\nfor PSG; however, they may be indications of sleep apnea when other findings are also\npresent. Other causes of sleepiness should be ruled out via a sleepiness scale before",
+      "score": 0.03278688524590164,
+      "method": "hybrid",
+      "backend": "rrf(bm25,tfidf_fallback)"
+    },
+    {
+      "chunk_id": "L36593-v37-p09-c01",
+      "policy_id": "L36593",
+      "version": "37",
+      "effective_date": "2025-03-20",
+      "page": 9,
+      "heading": "Limitation of Coverage:",
+      "text": "Limitation of Coverage:\nSleep testing performed using an unattended portable monitor (HST) for the diagnosis of\nOSA must adhere to the guidelines specified in \"Clinical Guidelines for the Use of\nUnattended Portable Monitors in the Diagnosis of OSA in Adult Patients\". If discrepancies\nexist between these guidelines and this LCD, the parameters in this LCD take precedence.\nHST is covered only for the diagnostic study of OSA and for no other indications.\nHSTs may be used in addition to a face-to-face clinical assessment by the treating\nphysician, Epworth Sleepiness Scale, and physical examination to diagnose OSA;\nspecifically, it is intended only for those patients who exhibit clinical signs and symptoms of\nOSA.\nHST is not covered for patients with certain medical comorbidities, including:",
+      "score": 0.03225806451612903,
+      "method": "hybrid",
+      "backend": "rrf(bm25,tfidf_fallback)"
+    },
+    {
+      "chunk_id": "L36593-v37-p08-c04",
+      "policy_id": "L36593",
+      "version": "37",
+      "effective_date": "2025-03-20",
+      "page": 8,
+      "heading": "5. Restless Legs Syndrome (RLS) and PLMD:",
+      "text": "PSG is indicated when a diagnosis of PLMD is considered because of complaints by the\npatient or an observer of repetitive limb movements during sleep and frequent awakenings,\nfragmented sleep, difficulty maintaining sleep, or excessive daytime sleepiness.",
+      "score": 0.031746031746031744,
+      "method": "hybrid",
+      "backend": "rrf(bm25,tfidf_fallback)"
+    }
+  ]
+}

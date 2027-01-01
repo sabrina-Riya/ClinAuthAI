@@ -1,0 +1,15 @@
+{
+  "status": 422,
+  "body": {
+    "detail": [
+      {
+        "loc": [
+          "body",
+          "decision"
+        ],
+        "msg": "Input should be 'accepted', 'needs_review' or 'corrected'"
+      }
+    ],
+    "disclaimer": "PROTOTYPE - SYNTHETIC DATA ONLY - NOT FOR CLINICAL USE. This system does not diagnose, recommend treatment, or approve or deny care or coverage. All findings require human review."
+  }
+}

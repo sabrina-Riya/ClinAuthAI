@@ -1,0 +1,587 @@
+{
+  "disclaimer": "PROTOTYPE - SYNTHETIC DATA ONLY - NOT FOR CLINICAL USE. This system does not diagnose, recommend treatment, or approve or deny care or coverage. All findings require human review.",
+  "document_id": "DOC-35c0ef27021d",
+  "record_id": 1,
+  "validated": true,
+  "stale": false,
+  "validated_at": "2026-12-31T11:05:02.737090+00:00",
+  "missing_fields": {
+    "document_id": "DOC-35c0ef27021d",
+    "extractor": "regex_v1",
+    "required_fields": [
+      "patient_name",
+      "patient_id",
+      "date_of_birth",
+      "sex",
+      "encounter_date",
+      "encounter_type",
+      "active_conditions",
+      "active_medications",
+      "recent_procedure",
+      "bmi",
+      "blood_pressure",
+      "chief_complaint",
+      "symptom_duration",
+      "snoring",
+      "witnessed_apneas",
+      "epworth_score",
+      "previous_treatment",
+      "prior_sleep_study",
+      "suspected_condition",
+      "requested_test"
+    ],
+    "findings": []
+  },
+  "consistency": {
+    "patient_key": "d00a17e9-2868-cd2a-b339-d455161b1be0",
+    "document_ids": [
+      "DOC-35c0ef27021d",
+      "DOC-aa43576212c7"
+    ],
+    "conflicts": [
+      {
+        "field_name": "active_medications",
+        "observations": [
+          {
+            "value": [
+              "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule",
+              "72 HR Fentanyl 0.025 MG/HR Transdermal System",
+              "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet",
+              "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+              "Simvastatin 10 MG Oral Tablet"
+            ],
+            "status": "explicit",
+            "evidence": {
+              "source_document_id": "DOC-35c0ef27021d",
+              "page_number": 1,
+              "quote": "Active medications on record:\n- 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule\n- 72 HR Fentanyl 0.025 MG/HR Transdermal System\n- Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet\n- Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet\n- Simvastatin 10 MG Oral Tablet",
+              "extraction_method": "regex_v1"
+            },
+            "encounter_date": "2026-12-21"
+          },
+          {
+            "value": [
+              "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule",
+              "72 HR Fentanyl! 0.025 MG/HR Transdermal System",
+              "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet",
+              "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+              "Simvastatin 10 MG Oral Tablet"
+            ],
+            "status": "explicit",
+            "evidence": {
+              "source_document_id": "DOC-aa43576212c7",
+              "page_number": 1,
+              "quote": "Active medications on record:\n\n- 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule\n- 72 HR Fentanyl! 0.025 MG/HR Transdermal System\n\n- Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet\n\n- Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet\n\n- Simvastatin 10 MG Oral Tablet",
+              "extraction_method": "regex_v1"
+            },
+            "encounter_date": "2026-12-21"
+          }
+        ]
+      },
+      {
+        "field_name": "symptom_duration",
+        "observations": [
+          {
+            "value": "8 months",
+            "status": "explicit",
+            "evidence": {
+              "source_document_id": "DOC-35c0ef27021d",
+              "page_number": 1,
+              "quote": "Symptom duration: 8 months.",
+              "extraction_method": "regex_v1"
+            },
+            "encounter_date": "2026-12-21"
+          },
+          {
+            "value": "26 months",
+            "status": "explicit",
+            "evidence": {
+              "source_document_id": "DOC-aa43576212c7",
+              "page_number": 1,
+              "quote": "Symptoms have been present for 26 months.",
+              "extraction_method": "regex_v1"
+            },
+            "encounter_date": "2026-12-21"
+          }
+        ]
+      }
+    ],
+    "not_in_all_documents": [],
+    "warnings": []
+  },
+  "compared_records": [
+    {
+      "document_id": "DOC-aa43576212c7",
+      "record_id": 2
+    }
+  ],
+  "policy_review": {
+    "notice": "Prototype output - not for clinical use. Not a coverage or eligibility decision. Policy applicability (payer, jurisdiction, date of service) is not verified.",
+    "document_id": "DOC-35c0ef27021d",
+    "extractor": "regex_v1",
+    "policy_id": "L36593",
+    "version": "37",
+    "findings": [
+      {
+        "requirement_id": "L36593-DOC-NECESSITY",
+        "description": "Medical record documents necessity for each date of service.",
+        "verification_status": "pending_human_review",
+        "applicability": "indicated_by_document",
+        "documentation_status": "documentation_located",
+        "notes": [],
+        "clinical_evidence": [
+          {
+            "field_name": "encounter_date",
+            "status": "explicit",
+            "evidence": [
+              {
+                "source_document_id": "DOC-35c0ef27021d",
+                "page_number": 1,
+                "quote": "Most recent encounter date: 2026-12-21",
+                "extraction_method": "regex_v1"
+              }
+            ]
+          },
+          {
+            "field_name": "chief_complaint",
+            "status": "explicit",
+            "evidence": [
+              {
+                "source_document_id": "DOC-35c0ef27021d",
+                "page_number": 1,
+                "quote": "Chief complaint: excessive daytime sleepiness and unrefreshing sleep.",
+                "extraction_method": "regex_v1"
+              }
+            ]
+          },
+          {
+            "field_name": "suspected_condition",
+            "status": "explicit",
+            "evidence": [
+              {
+                "source_document_id": "DOC-35c0ef27021d",
+                "page_number": 1,
+                "quote": "Suspected condition: obstructive sleep apnea.",
+                "extraction_method": "regex_v1"
+              }
+            ]
+          },
+          {
+            "field_name": "requested_test",
+            "status": "explicit",
+            "evidence": [
+              {
+                "source_document_id": "DOC-35c0ef27021d",
+                "page_number": 1,
+                "quote": "Requested test: attended in-laboratory polysomnography.",
+                "extraction_method": "regex_v1"
+              }
+            ]
+          }
+        ],
+        "policy_quote": "The patient's medical record must document the medical necessity of services performed for each date of service submitted on a claim",
+        "cited_passage": {
+          "chunk_id": "L36593-v37-p13-c03",
+          "policy_id": "L36593",
+          "version": "37",
+          "effective_date": "2025-03-20",
+          "page": 13,
+          "heading": "Documentation Requirements",
+          "text": "Documentation Requirements\nThe patient's medical record must document the medical necessity of services performed for\neach date of service submitted on a claim, and documentation must be available to the A/B\nMAC upon request.\nThe sleep disorder clinic must have on file, in the patient's record, documentation that\nnarcolepsy symptoms are severe enough to interfere with the patient's well-being and\nhealth.",
+          "score": 0.03278688524590164,
+          "method": "hybrid",
+          "backend": "rrf(bm25,tfidf_fallback)"
+        },
+        "supporting_passages": [
+          {
+            "chunk_id": "L36593-v37-p04-c03",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 4,
+            "heading": "Criteria for coverage of Diagnostic Tests",
+            "text": "Criteria for coverage of Diagnostic Tests\nAll reasonable and necessary diagnostic tests performed by sleep disorder clinics (Sleep\nDisorder Centers or Laboratories for Sleep Related Breathing Disorders) given for the\nmedical conditions listed under Medical Conditions for Which Testing is Covered are covered,\nwhen all of the following criteria are met:\nThe documentation should be retained in the patient's medical record.\nFor a study to be reported as a polysomnogram, sleep must be recorded and staged.\nPSG is defined to include, but is not limited to, the following:\nA 1-4 lead electroencephalogram (EEG) to measure global neural encephalographic activity using\nelectrodes placed on the scalp\nElectrooculogram (EOG) to measure eye movements using electrodes placed near the outer canthus\nof each eye",
+            "score": 0.03225806451612903,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          },
+          {
+            "chunk_id": "L36593-v37-p02-c02",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 2,
+            "heading": "Document Information",
+            "text": "LCD Information\nDocument Information\nLCD ID\nL36593\nLCD Title\nPolysomnography\nProposed LCD in Comment Period\nN/A\nSource Proposed LCD\nDL36593 \nOriginal Effective Date\nFor services performed on or after 06/13/2016\nRevision Effective Date\nFor services performed on or after 03/20/2025\nRevision Ending Date\nN/A\nRetirement Date\nN/A",
+            "score": 0.031746031746031744,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          },
+          {
+            "chunk_id": "L36593-v37-p04-c02",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 4,
+            "heading": "Coverage Indications, Limitations, and/or Medical Necessity",
+            "text": "Coverage Guidance\nCoverage Indications, Limitations, and/or Medical Necessity\nThis is a limited coverage LCD that requires accreditation for all sleep disorder clinics\nproviding Medicare services.\nSleep studies and polysomnography (PSG) refer to the continuous and simultaneous\nmonitoring and recording of various physiological and pathophysiological parameters of\nsleep for 6 or more hours with physician review, interpretation and report. The studies are\nperformed to diagnose a variety of sleep disorders and to evaluate a patient's response to\ntherapies such as continuous positive airway pressure (CPAP). PSG is distinguished from\nsleep studies by the inclusion of sleep staging.",
+            "score": 0.031009615384615385,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          }
+        ],
+        "requires_human_review": true
+      },
+      {
+        "requirement_id": "L36593-COND-EVIDENCE",
+        "description": "Clinical evidence of a listed condition.",
+        "verification_status": "pending_human_review",
+        "applicability": "indicated_by_document",
+        "documentation_status": "documentation_located",
+        "notes": [],
+        "clinical_evidence": [
+          {
+            "field_name": "suspected_condition",
+            "status": "explicit",
+            "evidence": [
+              {
+                "source_document_id": "DOC-35c0ef27021d",
+                "page_number": 1,
+                "quote": "Suspected condition: obstructive sleep apnea.",
+                "extraction_method": "regex_v1"
+              }
+            ]
+          },
+          {
+            "field_name": "chief_complaint",
+            "status": "explicit",
+            "evidence": [
+              {
+                "source_document_id": "DOC-35c0ef27021d",
+                "page_number": 1,
+                "quote": "Chief complaint: excessive daytime sleepiness and unrefreshing sleep.",
+                "extraction_method": "regex_v1"
+              }
+            ]
+          }
+        ],
+        "policy_quote": "Diagnostic testing will only be covered if the patient demonstrates clinical evidence of 1 or more of the following conditions:",
+        "cited_passage": {
+          "chunk_id": "L36593-v37-p05-c03",
+          "policy_id": "L36593",
+          "version": "37",
+          "effective_date": "2025-03-20",
+          "page": 5,
+          "heading": "Medical Conditions for Which Testing is Covered",
+          "text": "Medical Conditions for Which Testing is Covered\nDiagnostic testing will only be covered if the patient demonstrates clinical evidence of 1 or\nmore of the following conditions:",
+          "score": 0.03278688524590164,
+          "method": "hybrid",
+          "backend": "rrf(bm25,tfidf_fallback)"
+        },
+        "supporting_passages": [
+          {
+            "chunk_id": "L36593-v37-p17-c02",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 17,
+            "heading": "Revision History Information",
+            "text": "Under Coverage Indications,\nLimitations and/or Medical\nNecessity removed quoted\nInternet Only Manual (IOM) text.\nUnder the subheading Medical\nConditions for Which Testing is\nCovered replaced the first\nparagraph containing IOM text\nwith the verbiage \u201cDiagnostic\ntesting will only be covered if the\npatient demonstrates clinical\nProvider\nEducation/Guidance",
+            "score": 0.03225806451612903,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          },
+          {
+            "chunk_id": "L36593-v37-p04-c03",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 4,
+            "heading": "Criteria for coverage of Diagnostic Tests",
+            "text": "Criteria for coverage of Diagnostic Tests\nAll reasonable and necessary diagnostic tests performed by sleep disorder clinics (Sleep\nDisorder Centers or Laboratories for Sleep Related Breathing Disorders) given for the\nmedical conditions listed under Medical Conditions for Which Testing is Covered are covered,\nwhen all of the following criteria are met:\nThe documentation should be retained in the patient's medical record.\nFor a study to be reported as a polysomnogram, sleep must be recorded and staged.\nPSG is defined to include, but is not limited to, the following:\nA 1-4 lead electroencephalogram (EEG) to measure global neural encephalographic activity using\nelectrodes placed on the scalp\nElectrooculogram (EOG) to measure eye movements using electrodes placed near the outer canthus\nof each eye",
+            "score": 0.03125763125763126,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          },
+          {
+            "chunk_id": "L36593-v37-p18-c01",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 18,
+            "heading": "Revision History Information",
+            "text": "Revision\nHistory\nDate\nRevision\nHistory\nNumber\nRevision History Explanation\nReasons for Change\nevidence of one or more of the\nfollowing conditions:\u201d. Under the\nsubheading Limitations of\nCoverage: removed italics from\ntext.\nAt this time 21\nCentury Cures\nAct will apply to new and revised\nLCDs that restrict coverage which\nrequires comment and notice. This\nrevision is not a restriction to the\ncoverage determination; and,\ntherefore not all the fields included\non the LCD are applicable as\nnoted in this policy.\n\u00a0\n01/01/2019\nR7\nUnder ICD-10 Codes that Support\nMedical Necessity Group 3: Codes\nadded G47.11 and G47.12 and\ndeleted R06.83.",
+            "score": 0.031024531024531024,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          }
+        ],
+        "requires_human_review": true
+      },
+      {
+        "requirement_id": "L36593-ORDERING",
+        "description": "Test ordered by a treating physician or practitioner. No extracted field covers the orderer.",
+        "verification_status": "pending_human_review",
+        "applicability": "indicated_by_document",
+        "documentation_status": "manual_review_required",
+        "notes": [],
+        "clinical_evidence": [],
+        "policy_quote": "diagnostic tests may only be ordered by the treating physician",
+        "cited_passage": {
+          "chunk_id": "L36593-v37-p04-c01",
+          "policy_id": "L36593",
+          "version": "37",
+          "effective_date": "2025-03-20",
+          "page": 4,
+          "heading": "CMS National Coverage Policy",
+          "text": "42 CFR \u00a7410.32(a) indicates that diagnostic tests may only be ordered by the treating\nphysician (or other treating practitioner acting within the scope of his or her license and\nMedicare requirements).\nCMS Internet-Only Manual, Pub. 100-02, Medicare Benefit Policy Manual, Chapter 15, \u00a770\nSleep Disorder Clinics\nCMS Internet-Only Manual, Pub. 100-03, Medicare National Coverage Determinations (NCD)\nManual, Chapter 1, Part 4, \u00a7240.4 Continuous Positive Airway Pressure (CPAP) Therapy for\nObstructive Sleep Apnea (OSA) (Effective March 13, 2008) and \u00a7240.4.1 Sleep Testing for\nObstructive Sleep Apnea (OSA) (Effective March 3, 2009)",
+          "score": 0.03278688524590164,
+          "method": "hybrid",
+          "backend": "rrf(bm25,tfidf_fallback)"
+        },
+        "supporting_passages": [
+          {
+            "chunk_id": "L36593-v37-p09-c01",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 9,
+            "heading": "Limitation of Coverage:",
+            "text": "Limitation of Coverage:\nSleep testing performed using an unattended portable monitor (HST) for the diagnosis of\nOSA must adhere to the guidelines specified in \"Clinical Guidelines for the Use of\nUnattended Portable Monitors in the Diagnosis of OSA in Adult Patients\". If discrepancies\nexist between these guidelines and this LCD, the parameters in this LCD take precedence.\nHST is covered only for the diagnostic study of OSA and for no other indications.\nHSTs may be used in addition to a face-to-face clinical assessment by the treating\nphysician, Epworth Sleepiness Scale, and physical examination to diagnose OSA;\nspecifically, it is intended only for those patients who exhibit clinical signs and symptoms of\nOSA.\nHST is not covered for patients with certain medical comorbidities, including:",
+            "score": 0.03200204813108039,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          },
+          {
+            "chunk_id": "L36593-v37-p11-c02",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 11,
+            "heading": "Accreditation",
+            "text": "The sleep laboratory or testing facility must be affiliated with a hospital or be under the\ndirection and control of a physician (MD/DO) who meets 1 of the following requirements,\neven though the diagnostic test may be performed in the absence of direct physician\nsupervision. The raw data from all sleep tests must be reviewed and the tests must be\ninterpreted by a physician who meets at least 1 of the following requirements:",
+            "score": 0.03200204813108039,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          },
+          {
+            "chunk_id": "L36593-v37-p05-c02",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 5,
+            "heading": "Criteria for coverage of Diagnostic Tests",
+            "text": "Sleep studies are performed in a hospital, sleep laboratory or by an Independent Diagnostic\nTreatment Facility (IDTF) that is supervised by a physician (MD/DO) trained in analyzing and\ninterpreting the recordings and should be attended by a trained technologist. (For exception\nto the attendance requirement, see the section on sleep apnea below).",
+            "score": 0.03125,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          }
+        ],
+        "requires_human_review": true
+      },
+      {
+        "requirement_id": "L36593-SLEEPINESS-SCALE",
+        "description": "Sleepiness scale used before a sleep study. The sentence continues onto page 10.",
+        "verification_status": "pending_human_review",
+        "applicability": "indicated_by_document",
+        "documentation_status": "documentation_located",
+        "notes": [],
+        "clinical_evidence": [
+          {
+            "field_name": "epworth_score",
+            "status": "explicit",
+            "evidence": [
+              {
+                "source_document_id": "DOC-35c0ef27021d",
+                "page_number": 1,
+                "quote": "Epworth Sleepiness Scale score: 11/24.",
+                "extraction_method": "regex_v1"
+              }
+            ]
+          }
+        ],
+        "policy_quote": "Other causes of sleepiness should be ruled out via a sleepiness scale before",
+        "cited_passage": {
+          "chunk_id": "L36593-v37-p09-c04",
+          "policy_id": "L36593",
+          "version": "37",
+          "effective_date": "2025-03-20",
+          "page": 9,
+          "heading": "PSG, HST and MSLT are not covered in the following situations:",
+          "text": "PSG, HST and MSLT are not covered in the following situations:\n1. For the diagnosis of patients with chronic insomnia.\nSnoring and nasal obstructive signs and symptoms are not, in and of themselves, indications\nfor PSG; however, they may be indications of sleep apnea when other findings are also\npresent. Other causes of sleepiness should be ruled out via a sleepiness scale before",
+          "score": 0.03278688524590164,
+          "method": "hybrid",
+          "backend": "rrf(bm25,tfidf_fallback)"
+        },
+        "supporting_passages": [
+          {
+            "chunk_id": "L36593-v37-p09-c01",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 9,
+            "heading": "Limitation of Coverage:",
+            "text": "Limitation of Coverage:\nSleep testing performed using an unattended portable monitor (HST) for the diagnosis of\nOSA must adhere to the guidelines specified in \"Clinical Guidelines for the Use of\nUnattended Portable Monitors in the Diagnosis of OSA in Adult Patients\". If discrepancies\nexist between these guidelines and this LCD, the parameters in this LCD take precedence.\nHST is covered only for the diagnostic study of OSA and for no other indications.\nHSTs may be used in addition to a face-to-face clinical assessment by the treating\nphysician, Epworth Sleepiness Scale, and physical examination to diagnose OSA;\nspecifically, it is intended only for those patients who exhibit clinical signs and symptoms of\nOSA.\nHST is not covered for patients with certain medical comorbidities, including:",
+            "score": 0.03225806451612903,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          },
+          {
+            "chunk_id": "L36593-v37-p07-c03",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 7,
+            "heading": "3. PARASOMNIA:",
+            "text": "3. PARASOMNIA:\nNormally, a clinical history, neurologic examination, and routine EEG obtained while the\npatient is awake and asleep are often sufficient to establish the diagnosis and permit the\nappropriate treatment of sleep-related epilepsy. In addition, common, uncomplicated, non-\ninjurious parasomnias, such as typical disorders of arousal, nightmares, enuresis,\nsomniloquy, and bruxism can usually be diagnosed by clinical evaluation alone.\nPSG is indicated to provide a diagnostic classification or prognosis when both of the\nfollowing exist:\n\u2022 When the clinical evaluation and results of standard EEG have ruled out a seizure disorder;\nand\n\u2022 In cases that present a history of episodes during sleep that result in harm to the patient or\nothers.",
+            "score": 0.03149801587301587,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          },
+          {
+            "chunk_id": "L36593-v37-p05-c02",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 5,
+            "heading": "Criteria for coverage of Diagnostic Tests",
+            "text": "Sleep studies are performed in a hospital, sleep laboratory or by an Independent Diagnostic\nTreatment Facility (IDTF) that is supervised by a physician (MD/DO) trained in analyzing and\ninterpreting the recordings and should be attended by a trained technologist. (For exception\nto the attendance requirement, see the section on sleep apnea below).",
+            "score": 0.03125763125763126,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          }
+        ],
+        "requires_human_review": true
+      },
+      {
+        "requirement_id": "L36593-SNORING",
+        "description": "Snoring alone is not an indication; reviewer looks for other findings. Treating witnessed apneas as such a finding is this project's mapping, not LCD wording.",
+        "verification_status": "pending_human_review",
+        "applicability": "indicated_by_document",
+        "documentation_status": "manual_review_required",
+        "notes": [],
+        "clinical_evidence": [
+          {
+            "field_name": "snoring",
+            "status": "explicit",
+            "evidence": [
+              {
+                "source_document_id": "DOC-35c0ef27021d",
+                "page_number": 1,
+                "quote": "Snoring history: loud nightly snoring.",
+                "extraction_method": "regex_v1"
+              }
+            ]
+          },
+          {
+            "field_name": "witnessed_apneas",
+            "status": "explicit",
+            "evidence": [
+              {
+                "source_document_id": "DOC-35c0ef27021d",
+                "page_number": 1,
+                "quote": "Observed breathing: breathing pauses observed by a bed partner.",
+                "extraction_method": "regex_v1"
+              }
+            ]
+          },
+          {
+            "field_name": "chief_complaint",
+            "status": "explicit",
+            "evidence": [
+              {
+                "source_document_id": "DOC-35c0ef27021d",
+                "page_number": 1,
+                "quote": "Chief complaint: excessive daytime sleepiness and unrefreshing sleep.",
+                "extraction_method": "regex_v1"
+              }
+            ]
+          }
+        ],
+        "policy_quote": "Snoring and nasal obstructive signs and symptoms are not, in and of themselves, indications for PSG",
+        "cited_passage": {
+          "chunk_id": "L36593-v37-p09-c04",
+          "policy_id": "L36593",
+          "version": "37",
+          "effective_date": "2025-03-20",
+          "page": 9,
+          "heading": "PSG, HST and MSLT are not covered in the following situations:",
+          "text": "PSG, HST and MSLT are not covered in the following situations:\n1. For the diagnosis of patients with chronic insomnia.\nSnoring and nasal obstructive signs and symptoms are not, in and of themselves, indications\nfor PSG; however, they may be indications of sleep apnea when other findings are also\npresent. Other causes of sleepiness should be ruled out via a sleepiness scale before",
+          "score": 0.03278688524590164,
+          "method": "hybrid",
+          "backend": "rrf(bm25,tfidf_fallback)"
+        },
+        "supporting_passages": [
+          {
+            "chunk_id": "L36593-v37-p08-c02",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 8,
+            "heading": "4. Other Respiratory Disorders:",
+            "text": "4. Other Respiratory Disorders: This diagnostic category includes breathing disorders that\nare not principally defined by obstructive or central apnea/hypopnea or the upper airways\nresistance syndrome (UARS).\nPSG is indicated for patients with neuromuscular disorder and sleep-related symptoms to\nevaluate symptoms of sleep disorder that are not adequately diagnosed by obtaining a\nsleep history, assessing sleep hygiene, and reviewing sleep diaries.\nPSG and HST are not indicated to diagnose chronic lung disease. Nocturnal hypoxemia in\npatients with chronic obstructive, restrictive, or reactive lung disease is usually adequately\nevaluated by oximetry and does not require PSG or HST. However, if the patient\u2019s symptoms\nsuggest a diagnosis of OSA or periodic limb movement disorder (PLMD), indications for PSG\nare the same as for those disorders in patients without chronic lung disease.",
+            "score": 0.03225806451612903,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          },
+          {
+            "chunk_id": "L36593-v37-p09-c01",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 9,
+            "heading": "Limitation of Coverage:",
+            "text": "Limitation of Coverage:\nSleep testing performed using an unattended portable monitor (HST) for the diagnosis of\nOSA must adhere to the guidelines specified in \"Clinical Guidelines for the Use of\nUnattended Portable Monitors in the Diagnosis of OSA in Adult Patients\". If discrepancies\nexist between these guidelines and this LCD, the parameters in this LCD take precedence.\nHST is covered only for the diagnostic study of OSA and for no other indications.\nHSTs may be used in addition to a face-to-face clinical assessment by the treating\nphysician, Epworth Sleepiness Scale, and physical examination to diagnose OSA;\nspecifically, it is intended only for those patients who exhibit clinical signs and symptoms of\nOSA.\nHST is not covered for patients with certain medical comorbidities, including:",
+            "score": 0.03149801587301587,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          },
+          {
+            "chunk_id": "L36593-v37-p10-c01",
+            "policy_id": "L36593",
+            "version": "37",
+            "effective_date": "2025-03-20",
+            "page": 10,
+            "heading": "PSG, HST and MSLT are not covered in the following situations:",
+            "text": "performing a sleep study.\n2. To preoperatively evaluate a patient for laser-assisted uvulopalatopharyngoplasty\nwithout clinical evidence that OSA is suspected;\n3. To diagnose chronic lung disease (nocturnal hypoxemia in patients with chronic,\nobstructive, restrictive or reactive lung disease is usually adequately evaluated by oximetry;\nhowever, if the patient's sign/symptoms suggest a diagnosis of OSA, PSG may be\nconsidered medically necessary);\n4. In cases where seizure disorders have not been ruled out;\n5. In cases of typical, uncomplicated, and non-injurious parasomnias when the diagnosis is\nclearly delineated;\n6. For patients with epilepsy, who have no specific complaints consistent with a sleep\ndisorder;\n7. For patients with symptoms suggestive of PLMD or RLS unless symptoms are suspected\nof being related to a covered indication;",
+            "score": 0.03149801587301587,
+            "method": "hybrid",
+            "backend": "rrf(bm25,tfidf_fallback)"
+          }
+        ],
+        "requires_human_review": true
+      }
+    ],
+    "not_indicated": [
+      "L36593-NARC-SEVERITY",
+      "L36593-REPEAT-APNEA",
+      "L36593-PLMD",
+      "L36593-PARASOMNIA",
+      "L36593-HST-ASSESSMENT",
+      "L36593-HST-COMORBIDITY"
+    ],
+    "warnings": []
+  },
+  "warnings": [],
+  "reviews": [
+    {
+      "id": 1,
+      "document_id": "DOC-35c0ef27021d",
+      "record_id": 1,
+      "field_name": "active_medications",
+      "decision": "needs_review",
+      "original_value": [
+        "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule",
+        "72 HR Fentanyl 0.025 MG/HR Transdermal System",
+        "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet",
+        "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "Simvastatin 10 MG Oral Tablet"
+      ],
+      "original_status": "explicit",
+      "corrected_value": null,
+      "comment": "Compare the scanned page with the original.",
+      "reviewer": "Sample reviewer (test run)",
+      "created_at": "2026-12-31T11:05:02.748003+00:00"
+    }
+  ]
+}
